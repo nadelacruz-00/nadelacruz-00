@@ -1,20 +1,21 @@
-<img alt="nadelacruz-00 · mainline Linux on a Snapdragon tablet" src="assets/header.svg" width="100%">
+## Hallo! 👋
 
-Daily driver is a OnePlus Pad 3 running Ubuntu on the [mainline port](https://github.com/TheMojoMan/oneplus-erhai-linux). Most repos here fix something on it, or build a tool missing for Linux aarch64.
+Mainline Linux on a Snapdragon tablet, one fix at a time.
 
-- **[correctiond](https://github.com/nadelacruz-00/correctiond)** · Local autocorrect for GNOME on Wayland. An IBus engine in Rust that learns your words, knows your layout (QWERTY, Colemak, on-screen keys) and never sends anything off the machine. [Import cookbook](https://github.com/nadelacruz-00/correctiond-import-cookbook) turns chat exports into vocab files.
-- **[erhai-camera-ae](https://github.com/nadelacruz-00/erhai-camera-ae)** · Auto-exposure and rear autofocus for PipeWire camera apps. [Reported the mirrored front camera](https://github.com/TheMojoMan/oneplus-erhai-ubuntu/pull/1) upstream.
-- **[erhai-gpu-lab](https://github.com/nadelacruz-00/erhai-gpu-lab)** · GPU runtime-PM test lab for the Adreno 830 GMU freeze. [Hang recovery](https://github.com/TheMojoMan/oneplus-erhai-linux-old/pull/9) and [recovery deadlock fixes with a8xx crash dumps](https://github.com/TheMojoMan/oneplus-erhai-linux-old/pull/10), both merged upstream.
-- **[erhai-charging-lab](https://github.com/nadelacruz-00/erhai-charging-lab)** · USB-C charging test lab. Took the port from 25 W to [39 W](https://github.com/TheMojoMan/oneplus-erhai-linux-old/pull/2), then [50 W](https://github.com/TheMojoMan/oneplus-erhai-linux-old/pull/7) PPS charging, both merged.
-- **[erhai-sleep-lab](https://github.com/nadelacruz-00/erhai-sleep-lab)** · Suspend/resume test lab with an on-device flight recorder.
-- **[oneplus-pad3-macos](https://github.com/nadelacruz-00/oneplus-pad3-macos)** · Native macOS on the Pad 3, next to Ubuntu. Experimental port of [yzddmr6's Pad 2 Pro work](https://github.com/yzddmr6/onepluspad-2pro-macos).
-- **Pad 3 kernel fixes** · [Keyboard over Bluetooth](https://github.com/TheMojoMan/oneplus-erhai-linux-old/pull/13), [Bluetooth power-on 3 s faster](https://github.com/TheMojoMan/oneplus-erhai-linux/pull/2) and [video decoder source change](https://github.com/TheMojoMan/oneplus-erhai-linux/pull/1), all taken upstream.
-- **[status-bar-guard](https://github.com/nadelacruz-00/status-bar-guard)** · KernelSU module. Per-app status bar and shade suppression for a Linux desktop on Android.
-- **[magnetize](https://github.com/nadelacruz-00/magnetize)** · Magnet-style window snapping for GNOME, on any keyboard layout.
-- **[tokyonight-ubuntu](https://github.com/nadelacruz-00/tokyonight-ubuntu)** · Tokyo Night for Ubuntu GNOME: GTK, Shell, terminal, OSK and GDM in one idempotent, reversible installer.
-- **[tokyo-night-dragon-claude-desktop-theme](https://github.com/nadelacruz-00/tokyo-night-dragon-claude-desktop-theme)** · Claude Code mod: Tokyo Night colours, a dragon that breathes fire while Claude works, and a dragon-fire usage meter.
-- **[riffado](https://github.com/nadelacruz-00/riffado)** · Fork of the self-hosted Plaud transcription app: Tokyo Night theme, phone layout fixes, Highlight photo sync. [Connector ported to Firefox](https://github.com/nadelacruz-00/connector). [riffado-notes-skill](https://github.com/nadelacruz-00/riffado-notes-skill) turns recordings into English notes with diagrams and action items.
-- **[stepper](https://github.com/nadelacruz-00/stepper)** · Hands-free weigh-ins for openScale: opens the app when the Bluetooth scale wakes, alerts on weight-trend thresholds. [Omron HN-300T2 support](https://github.com/oliexdev/openScale/pull/1598) open upstream.
-- **[script-first-config](https://github.com/nadelacruz-00/script-first-config)** · Claude Code skill: Claude writes one script per task, runs it and judges the output. Fewer tool calls, one OK/FAIL line.
-- **[omp-setup](https://github.com/nadelacruz-00/omp-setup)** · Opinionated oh-my-pi setup: role-based model routing and a per-session scratchpad.
-- **[lig](https://github.com/nadelacruz-00/lig)** · Fork of the terminal autocomplete. [Zellij pane restore](https://github.com/KevenGoncalves/lig/pull/11) merged upstream.
+- 🐧 Daily driver is a OnePlus Pad 3 on Ubuntu, running the [mainline port](https://github.com/TheMojoMan/oneplus-erhai-linux). When it breaks, I fix it and send it upstream.
+- 🔧 Fixes I landed in the Pad 3 kernel:
+  - USB-C charging from 25 W to [39 W](https://github.com/TheMojoMan/oneplus-erhai-linux-old/pull/2), then [50 W](https://github.com/TheMojoMan/oneplus-erhai-linux-old/pull/7) PPS
+  - [GPU hang recovery](https://github.com/TheMojoMan/oneplus-erhai-linux-old/pull/9), plus [recovery deadlock fixes and a8xx crash dumps](https://github.com/TheMojoMan/oneplus-erhai-linux-old/pull/10)
+  - [Suspend/resume](https://github.com/TheMojoMan/oneplus-erhai-linux-old/pull/1): Wi-Fi oops, dead touch, USB PHY timeout
+  - [Bluetooth keyboard](https://github.com/TheMojoMan/oneplus-erhai-linux-old/pull/13) like on the pogo pins
+  - [Bluetooth power-on 3 s faster](https://github.com/TheMojoMan/oneplus-erhai-linux/pull/2), no more -84 errors
+  - [Video decoder](https://github.com/TheMojoMan/oneplus-erhai-linux/pull/1): clean source change and drain
+- 🧩 Elsewhere: [Zellij pane restore](https://github.com/KevenGoncalves/lig/pull/11) in lig.
+- 🐈 Cats, dogs, software architecture, and Linux.
+
+<p>
+  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=nadelacruz-00&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%" align="top">
+  <img alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nadelacruz-00&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&card_width=467" width="49%" align="top">
+</p>
+
+[LinkedIn](https://www.linkedin.com/in/nico-angelo-dela-cruz-9463a421a) · 🥭 Dried Mango Labs
