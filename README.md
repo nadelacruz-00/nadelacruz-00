@@ -5,7 +5,7 @@ My daily driver is a OnePlus Pad 3 running Ubuntu on a [mainline kernel](https:/
 It also boots [macOS](https://github.com/nadelacruz-00/oneplus-pad3-macos). I did the Pad 3 port, and the [original project](https://github.com/yzddmr6/onepluspad-2pro-macos) supports it now too.
 
 <p>
-  <img alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=nadelacruz-00&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="49%" align="top">
+  <img alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=nadelacruz-00&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&v=20261229" width="49%" align="top">
   <img alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=nadelacruz-00&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&card_width=467" width="49%" align="top">
 </p>
 
